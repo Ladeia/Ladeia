@@ -1,16 +1,31 @@
-## Hi there 👋
+# Antonio Ladeia
 
-<!--
-**Ladeia/Ladeia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Engineering software that lasts.**
 
-Here are some ideas to get you started:
+Senior Software Engineer · Software Architecture · Distributed Systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a software engineer based in Salvador, Brazil, with over 11 years of experience. I focus on building reliable, maintainable software and helping engineering teams improve how they design, deliver, and operate their systems.
+
+## Engineering focus
+
+- Software architecture and system design
+- Event-driven architectures and distributed systems
+- Reliability, observability, and software quality
+- Developer experience, automation, and continuous delivery
+- Technical leadership, mentoring, and knowledge sharing
+
+## Technology stack
+
+| Area | Technologies |
+| --- | --- |
+| Backend | Kotlin, Java, Spring, Python |
+| Cloud & infrastructure | AWS (SNS, SQS), Terraform |
+| Engineering tools | Gradle, Git, GitHub Actions, Shell |
+
+## Beyond engineering
+
+I'm also a Physical Education student, interested in the intersection of technology, education, and human movement.
+
+## Connect with me
+
+[Personal website](https://antonioladeia.com/) · [Blog](https://www.antonioladeia.com/blog/) · [LinkedIn](https://www.linkedin.com/in/antonioladeia/) · [Email](mailto:contato@antonioladeia.com)
